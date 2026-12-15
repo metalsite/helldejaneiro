@@ -1,5 +1,5 @@
 // HELL DE JANEIRO - SIMULATOR — service worker (PWA offline)
-const CACHE = 'helldejaneiro-v1';
+const CACHE = 'helldejaneiro-v4-animado';
 const CORE = [
   './',
   './index.html',
