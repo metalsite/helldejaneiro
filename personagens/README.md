@@ -27,3 +27,4 @@ Folhas visuais de referência dos personagens da versão unificada.
 - 21-inimigo-atirador-caminhada.png
 - PROMPTS-CAMINHADA.md — prompts das folhas de caminhada
 - PROMPTS-INIMIGOS.md — prompts dos novos tipos de inimigos
+- 22-maos-inicio-sem-armas.png — 8 poses de mão vazia sorteadas a cada início de partida
