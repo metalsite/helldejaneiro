@@ -5,8 +5,8 @@ Folhas visuais de referência dos personagens da versão unificada.
 1. `01-protagonista.png` — protagonista (visão no jogo: primeira pessoa, só a mão com itens)
 2. `02-bolsonabo.png` — BOLSONABO, aliado
 3. `03-nine.png` — NINE, líder de grupos de 4+ inimigos
-4. `04-baderna.png` — BADERNA, persegue o COWTCHE com a cadeira
-5. `05-cowtche.png` — COWTCHE, foge do BADERNA; ao ser atingido libera o item secreto CTPS
+4. `04-datreta.png` — DATRETA, persegue o COWTCHE com a cadeira
+5. `05-cowtche.png` — COWTCHE, foge do DATRETA; ao ser atingido libera o item secreto CTPS
 6. `06-turista-homem.png` — turista homem da praia
 7. `07-turista-mulher.png` — turista mulher da praia
 8. `08-pedestre-da-faixa.png` — pedestre que atravessa nas faixas
@@ -16,7 +16,7 @@ Folhas visuais de referência dos personagens da versão unificada.
 ## Folhas de caminhada/corrida (animação das pernas)
 - 11-bolsonabo-caminhada.png
 - 12-nine-caminhada.png
-- 13-baderna-corrida.png
+- 13-datreta-corrida.png
 - 14-cowtche-corrida.png
 - 15-pedestre-da-faixa-caminhada.png
 - 16-turista-mulher-caminhada.png
