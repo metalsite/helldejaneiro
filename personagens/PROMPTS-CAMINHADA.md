@@ -46,7 +46,7 @@ sempre nas mãos, apontado para baixo, balançando levemente com os passos.
 gravata, camisa clara, postura relaxada de quem lidera um grupo, mãos
 livres balançando ao caminhar, expressão calma e sorridente.
 
-## 3. BADERNA — [AÇÃO] = CORRIDA rápida e furiosa
+## 3. DATRETA — [AÇÃO] = CORRIDA rápida e furiosa
 
 [PERSONAGEM] = apresentador de TV de terno escuro e gravata, correndo
 segurando uma cadeira dobrável verde erguida acima da cabeça com as duas
